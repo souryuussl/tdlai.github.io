@@ -6,8 +6,8 @@ description: "介绍 TDLAI 的出发点：从学习 AI 工具开始，记录实�
 categories: ["AI+教育"]
 tags: ["创站文章", "AI 工具", "AI 教育"]
 cover:
-  image: "/images/tdlai-mascot.jpg"
-  alt: "TDLAI 白色金角龙吉祥物"
+  image: "/images/tdlai-brand.png"
+  alt: "TDLAI 品牌吉祥物桃大龙：戴眼镜的白色金角龙与书本"
   caption: "TDLAI · 一起在变化中学习"
   relative: false
 ShowToc: true

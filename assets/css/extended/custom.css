@@ -639,3 +639,102 @@ body.home-profile .main { max-width: 1080px; }
   .post-content { font-size: 16.5px; line-height: 1.85; }
   .post-content h2 { font-size: 1.45em; }
 }
+
+/* ==========================================================
+   品牌标识露出（2026-12-01）
+   新品牌形象：桃大龙 + TDL-AI。头像用龙头裁切，
+   文末品牌区用完整标识，列表/文章页用小头像点缀。
+   ========================================================== */
+/* 首页头像：显示完整品牌图（含 TDL-AI 文字），不做圆形裁切 */
+.profile img {
+  width: 150px;
+  height: 150px;
+  border-radius: 18px !important;
+  object-fit: contain;
+  background: #fff;
+}
+
+.post-brand-avatar,
+.page-header-brand,
+.home-brand-mark {
+  display: inline-block;
+  vertical-align: middle;
+  object-fit: contain;
+  border-radius: 9px;
+  border: 2px solid #fff;
+  background: var(--brand-pink-soft);
+  box-shadow: 0 3px 10px rgba(120, 84, 99, 0.14);
+}
+
+.post-brand-avatar {
+  width: 32px;
+  height: 32px;
+  margin-right: 8px;
+}
+
+.page-header-brand {
+  width: 56px;
+  height: 56px;
+  margin: 0 0 6px;
+  border-width: 3px;
+}
+
+.home-brand-mark {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+}
+
+.article-guide .brand-mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto 14px;
+  padding: 10px 16px;
+  max-width: 340px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--entry);
+}
+
+.article-guide .brand-mark img {
+  width: 62px;
+  height: 62px;
+  flex: 0 0 auto;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.article-guide .brand-mark-text {
+  text-align: left;
+  line-height: 1.5;
+}
+
+.article-guide .brand-mark-text strong {
+  display: block;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+  color: var(--brand-pink-deep);
+}
+
+.article-guide .brand-mark-text span {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--secondary);
+}
+
+[data-theme="dark"] .post-brand-avatar,
+[data-theme="dark"] .page-header-brand,
+[data-theme="dark"] .home-brand-mark {
+  border-color: var(--entry);
+}
+
+@media (max-width: 768px) {
+  .profile img { width: 124px; height: 124px; }
+  .post-brand-avatar { width: 28px; height: 28px; margin-right: 6px; }
+  .home-brand-mark { width: 28px; height: 28px; }
+  .article-guide .brand-mark { gap: 10px; padding: 8px 12px; }
+  .article-guide .brand-mark img { width: 52px; height: 52px; }
+}

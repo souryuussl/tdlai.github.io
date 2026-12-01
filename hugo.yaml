@@ -25,6 +25,14 @@ params:
   ShowLastMod: false
   description: "AI 工具学习、实用攻略与 AI 教育实践。"
   author: "TDLAI"
+  defaultImage: "/images/tdlai-brand.png"
+  assets:
+    favicon: "favicon.ico"
+    favicon16x16: "favicon-16x16.png"
+    favicon32x32: "favicon-32x32.png"
+    apple_touch_icon: "apple-touch-icon.png"
+    theme_color: "#fdf8fa"
+    msapplication_TileColor: "#b2506f"
   defaultTheme: auto
   disableThemeToggle: false
   ShowReadingTime: true
@@ -40,8 +48,8 @@ params:
     enabled: true
     title: "TDLAI"
     subtitle: "从 AI 工具实测和使用攻略出发，探索 AI 如何帮助学习与教学。持续记录实践、判断与教育场景中的真实问题。<br>合作/交流请在小红书、微信公众号、Bilibili 搜索：<strong>桃大龙的生活实验室</strong>；视频号搜索：<strong>TDLAI</strong>。"
-    imageUrl: "images/tdlai-mascot.jpg"
-    imageTitle: "TDLAI 吉祥物：白色金角龙"
+    imageUrl: "images/tdlai-brand.png"
+    imageTitle: "TDLAI 品牌形象：桃大龙与 TDL-AI 标识"
     imageWidth: 180
     imageHeight: 180
     buttons:

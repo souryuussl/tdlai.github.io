@@ -56,6 +56,7 @@
       {{- end }}
       {{- if not (.Param "hideMeta") }}
       <div class="post-meta">
+        <img class="post-brand-avatar" src="{{ "images/tdlai-brand.png" | absURL }}" alt="TDLAI 品牌形象：桃大龙与 TDL-AI" loading="lazy">
         {{- partial "post_meta.html" . -}}
         {{- partial "translation_list.html" . -}}
         {{- partial "edit_post.html" . -}}
