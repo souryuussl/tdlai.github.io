@@ -9,7 +9,7 @@ series_order: 3
 cover:
   image: "/images/ai-series/ai-series-03-cover.png"
   alt: "提示词三问：能做什么、不能做什么、必须做什么"
-draft: true
+draft: false
 ---
 
 很多人收藏了几十个“万能提示词”。真到用的时候，还是会出现两种情况：要么答得太泛，要么答得挺热闹，却不是你要的东西。
@@ -19,6 +19,22 @@ draft: true
 问题可能不在模板，而在你还没告诉它三件事：**能做什么、不能做什么、必须做什么。**
 
 <!--more-->
+
+**视频版**
+
+<div id="video" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.6em 0;border-radius:12px;background:#F4EFF2;">
+  <iframe
+    src="https://player.bilibili.com/player.html?bvid=BV1V71zzPEyp&page=1&high_quality=1&danmaku=0&autoplay=0"
+    title="别再背提示词模板了：三个问题划清 AI 的能力边界"
+    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+    allowfullscreen="allowfullscreen"
+    scrolling="no"
+    frameborder="0"
+    loading="lazy">
+  </iframe>
+</div>
+
+<p style="text-align:center;color:#8D7C82;font-size:14px;margin-top:-.6em;">视频版 · 约 6 分钟 · <a href="https://www.bilibili.com/video/BV1V71zzPEyp/">在 B 站打开看高清</a></p>
 
 ## 01 一个熟悉的翻车现场
 
@@ -208,5 +224,5 @@ draft: true
 **系列导航**
 
 - 上一篇：[大模型是怎么“学会说话”的？]({{< relref "/posts/2026-11-25-how-llm-learns-to-talk.md" >}})
-- 下一篇：[AI 为什么一本正经地胡说？幻觉的来路与知识库自救]({{< relref "/posts/2026-12-09-ai-hallucination-rag.md" >}})
+- 下一篇：AI 为什么一本正经地胡说？幻觉的来路与知识库自救（12 月 9 日上线）
 - 系列标签：[AI 赋能教学]({{< relref "/tags/ai-赋能教学" >}})
