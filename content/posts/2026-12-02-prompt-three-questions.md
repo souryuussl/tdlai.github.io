@@ -224,5 +224,5 @@ draft: false
 **系列导航**
 
 - 上一篇：[大模型是怎么“学会说话”的？]({{< relref "/posts/2026-11-25-how-llm-learns-to-talk.md" >}})
-- 下一篇：AI 为什么一本正经地胡说？幻觉的来路与知识库自救（12 月 9 日上线）
+- 下一篇：[AI 为什么一本正经地胡说？幻觉的来路与知识库自救]({{< relref "/posts/2026-12-09-ai-hallucination-rag.md" >}})
 - 系列标签：[AI 赋能教学]({{< relref "/tags/ai-赋能教学" >}})

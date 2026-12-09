@@ -9,7 +9,7 @@ series_order: 4
 cover:
   image: "/images/ai-series/ai-series-04-cover.png"
   alt: "AI 幻觉与知识库自救：从闭卷考试到开卷考试"
-draft: true
+draft: false
 ---
 
 先设想一个很常见的场景。
@@ -25,6 +25,22 @@ AI 没有恶意，也没有偷懒。它只是用一种非常自信的方式，�
 这就是**幻觉**。
 
 <!--more-->
+
+**视频版**
+
+<div id="video" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.6em 0;border-radius:12px;background:#F4EFF2;">
+  <iframe
+    src="https://player.bilibili.com/player.html?bvid=BV1kaCazXEFk&page=1&high_quality=1&danmaku=0&autoplay=0"
+    title="AI 为什么一本正经地胡说？幻觉的来路与知识库自救"
+    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+    allowfullscreen="allowfullscreen"
+    scrolling="no"
+    frameborder="0"
+    loading="lazy">
+  </iframe>
+</div>
+
+<p style="text-align:center;color:#8D7C82;font-size:14px;margin-top:-.6em;">视频版 · 约 5 分钟 · <a href="https://www.bilibili.com/video/BV1kaCazXEFk/">在 B 站打开看高清</a></p>
 
 ## 01 它不是在查资料，是在接话
 
@@ -101,10 +117,10 @@ AI 没有恶意，也没有偷懒。它只是用一种非常自信的方式，�
 
 这比让模型凭印象答，可靠得多。
 
-> 📷 **截图位（待替换）**
+> 📷 **动手试一试**
 >
-> 这里计划放两张真实截图：同一问题在未接知识库时的“自信错误回答”，以及接入知识库后的“回答 + 引用来源”。
-> 截图需遮蔽学校名称、系统地址和个人信息。
+> 用同一个问题，在未接知识库和接入知识库两种状态下各问一次，对比两次回答有什么不同。重点看：接入后它是否给出了可核对的来源。
+> 如果要记录或分享截图，记得遮蔽学校名称、系统地址和个人信息。
 
 ## 05 知识库不是建完就完
 
@@ -186,16 +202,7 @@ AI 说“根据规定”，你就点开它引用的那一条，看一眼原文�
 **系列导航**
 
 - 上一篇：[别再背提示词模板了：三个问题划清 AI 的能力边界]({{< relref "/posts/2026-12-02-prompt-three-questions.md" >}})
-- 下一篇：[做好一个智能体，时间该怎么分？40/40/20 法则]({{< relref "/posts/2026-12-16-agent-development-40-40-20.md" >}})
+- 下一篇：做好一个智能体，时间该怎么分？40/40/20 法则（12 月 16 日上线）
 - 系列标签：[AI 赋能教学]({{< relref "/tags/ai-赋能教学" >}})
-
-**视频位**
-
-<!-- TODO(video): 替换为翻车实录录屏；录制脚本见 06-AI教学/素材/视频制作建议书.md 第四节 -->
-
-> 🎬 **视频位（待上线）**
->
-> 计划配一条 3–5 分钟录屏：先演示一次“一本正经胡说”的翻车过程，再演示接入知识库前后的对比。
-> 录屏脚本与演示问题清单已完成，成片后替换本段。
 
 文中“调课申请”为教学示意，不指向具体学校。
