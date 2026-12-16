@@ -9,7 +9,7 @@ series_order: 5
 cover:
   image: "/images/ai-series/ai-series-05-cover.png"
   alt: "智能体开发时间分配：知识库 40%、提示词 40%、调试 20%"
-draft: true
+draft: false
 ---
 
 第一次做智能体，最容易掉进的坑是：把提示词改了二十遍，还是不满意。
@@ -19,6 +19,22 @@ draft: true
 问题可能不在提示词，而在你花时间的地方。
 
 <!--more-->
+
+**视频版**
+
+<div id="video" style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;margin:1.6em 0;border-radius:12px;background:#F4EFF2;">
+  <iframe
+    src="https://player.bilibili.com/player.html?bvid=BV1pdU3z5EUT&page=1&high_quality=1&danmaku=0&autoplay=0"
+    title="做好一个智能体，时间该怎么分？40/40/20 法则"
+    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+    allowfullscreen="allowfullscreen"
+    scrolling="no"
+    frameborder="0"
+    loading="lazy">
+  </iframe>
+</div>
+
+<p style="text-align:center;color:#8D7C82;font-size:14px;margin-top:-.6em;">视频版 · 约 5 分钟 · <a href="https://www.bilibili.com/video/BV1pdU3z5EUT/">在 B 站打开看高清</a></p>
 
 ## 01 一个反直觉的比例
 
@@ -89,10 +105,10 @@ draft: true
 | 启用 | 智能体确实绑定了这个知识库 | 在配置页确认绑定关系 |
 | 更新 | 有负责人、有更新记录 | 看版本号和更新日期 |
 
-> 📷 **截图位（待替换）**
+> 📷 **动手试一试**
 >
-> 这里计划放两张真实截图：知识库的分段预览与召回测试结果（问题、命中段落、匹配度）。
-> 截图需遮蔽文档中的学校名称、人名和内部编号。
+> 挑一份你手边的制度文件，传进知识库后打开分段预览：看每一段能不能独立读懂、条款编号有没有被切断。再用 10 个真实问题去问，逐个看检索结果里有没有命中对应的段落。
+> 如果要记录或分享截图，记得遮蔽文档中的学校名称、人名和内部编号。
 
 ## 03 四成给提示词：它决定回答的下限
 
@@ -230,16 +246,7 @@ draft: true
 **系列导航**
 
 - 上一篇：[AI 为什么一本正经地胡说？幻觉的来路与知识库自救]({{< relref "/posts/2026-12-09-ai-hallucination-rag.md" >}})
-- 下一篇：[从建工具到发布上线：一条普通教师也能跑通的智能体路径]({{< relref "/posts/2026-12-23-build-and-publish-agent.md" >}})
+- 下一篇：从建工具到发布上线：一条普通教师也能跑通的智能体路径（12 月 23 日上线）
 - 系列标签：[AI 赋能教学]({{< relref "/tags/ai-赋能教学" >}})
-
-**视频位**
-
-<!-- TODO(video): 替换为知识库配置录屏；录制脚本见 06-AI教学/素材/视频制作建议书.md -->
-
-> 🎬 **视频位（待上线）**
->
-> 计划配一条 8–10 分钟录屏：从上传一份制度文件开始，演示解析、分段、召回测试和提示词配置。
-> 录屏脚本与演示文件清单已完成，成片后替换本段。
 
 文中比例是经验值，不是精确公式。
