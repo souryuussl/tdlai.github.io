@@ -10,6 +10,7 @@ cover:
   image: "/images/ai-series/ai-series-03-cover.png"
   alt: "提示词三问：能做什么、不能做什么、必须做什么"
 draft: false
+outcome: "写提示词前先问的三个问题，附可抄模板"
 ---
 
 很多人收藏了几十个“万能提示词”。真到用的时候，还是会出现两种情况：要么答得太泛，要么答得挺热闹，却不是你要的东西。

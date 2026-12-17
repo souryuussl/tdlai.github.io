@@ -738,3 +738,63 @@ body.home-profile .main { max-width: 1080px; }
   .article-guide .brand-mark { gap: 10px; padding: 8px 12px; }
   .article-guide .brand-mark img { width: 52px; height: 52px; }
 }
+
+/* ==========================================================
+   UI/功能优化追加段（2026-12-17 预备，未上线）
+   保留原排版骨架：名片首屏+分类+卡片+TOC。只追加覆盖。
+   ========================================================== */
+/* 首屏层级：定位第一眼 */
+.main .profile{padding:36px 0 22px}
+.profile .profile_inner span{max-width:560px;font-size:1.06rem;line-height:1.85}
+.profile .profile_inner span::first-line{font-size:1.28rem;font-weight:700;color:#713e55;letter-spacing:.02em}
+.profile .social-icons a,.profile .social-icons .social-icon-no-link{width:38px;height:38px;border-radius:10px}
+.profile .button{border-radius:999px;padding:9px 20px;font-weight:600;color:#a34f70}
+/* 分类胶囊可扫描 */
+.home-categories{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:6px 0 22px}
+.home-category{padding:7px 16px;border:1px solid var(--border);border-radius:999px;background:var(--entry);font-size:14px;transition:.16s}
+.home-category:hover{border-color:#e2cbd6;color:#a34f70;transform:translateY(-1px)}
+/* 最新一篇大卡 + 卡片感官 */
+.first-entry{position:relative;padding:0 0 8px}
+.first-entry .entry-cover img{aspect-ratio:16/9;width:100%;object-fit:cover;border-radius:16px}
+.first-entry .entry-header h2{font-size:1.85rem;line-height:1.35;margin-top:14px}
+.first-entry::before{content:"最新";position:absolute;top:14px;left:14px;z-index:2;background:#b2506f;color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;letter-spacing:.08em}
+.post-entry{border-radius:16px;transition:transform .18s ease,box-shadow .18s ease}
+.post-entry:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(82,43,60,.10)}
+.post-entry .entry-cover img{aspect-ratio:16/9;width:100%;object-fit:cover}
+.entry-header h2{line-height:1.45}
+.entry-content{color:var(--secondary);line-height:1.75;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+/* 成果承诺行 */
+.entry-outcome{margin-top:8px;font-size:13.5px;color:#a34f70;font-weight:600}
+.entry-outcome::before{content:"跟做产出 · ";color:var(--secondary);font-weight:400}
+/* 阅读页：进度/目录/锚点 */
+#reading-progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#e58aa5,#b2506f);z-index:999}
+.toc-sidebar{font-size:13.5px;line-height:1.7}
+.toc-sidebar a{color:var(--secondary)}
+.toc-sidebar a:hover,.toc-sidebar a.active{color:#b2506f;font-weight:600}
+.post-content img{border-radius:12px;max-width:100%;height:auto}
+.post-content h2,.post-content h3{scroll-margin-top:80px}
+.paginav{border-radius:14px}
+.paginav a:hover{background:var(--brand-pink-soft,#fde8ee)}
+/* 回到顶部 + 页脚串联 */
+#back-to-top{position:fixed;right:18px;bottom:22px;width:42px;height:42px;border-radius:50%;border:1px solid var(--border);background:var(--entry);color:#a34f70;cursor:pointer;opacity:0;pointer-events:none;transition:.2s;box-shadow:0 8px 22px rgba(82,43,60,.12);z-index:998}
+#back-to-top.show{opacity:1;pointer-events:auto}
+.footer-platforms{text-align:center;font-size:13px;color:var(--secondary);padding:10px 16px 0;line-height:2}
+.footer-platforms a{color:var(--secondary);text-decoration:underline;text-underline-offset:3px}
+.footer-platforms a:hover{color:#b2506f}
+/* 搜索入口可见 */
+.menu a[href*="/search"]{font-weight:700;color:#a34f70}
+/* 暗色品牌对齐 */
+[data-theme="dark"] .profile .profile_inner span::first-line{color:#efb4c7}
+[data-theme="dark"] .first-entry::before{background:#b2506f}
+[data-theme="dark"] .entry-outcome{color:#efb4c7}
+/* 移动端优先 */
+@media (max-width:680px){
+  .main{padding:0 18px}
+  .profile img{width:112px;height:112px}
+  .profile .profile_inner h1{font-size:2rem}
+  .profile .profile_inner span{font-size:15.5px}
+  .first-entry .entry-header h2{font-size:1.45rem}
+  .entry-header h2{font-size:1.12rem}
+  .post-content{font-size:17px;line-height:1.85}
+  .toc-sidebar{display:none} /* 移动端目录收起，避免挤压正文；桌面保留 */
+}

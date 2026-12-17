@@ -10,6 +10,7 @@ cover:
   image: "/images/ai-series/ai-series-02-cover.png"
   alt: "大模型学习说话的三道关：接话、听指令、懂分寸"
 draft: false
+outcome: "一句话讲清大模型为什么会「说话」，课堂能直接用"
 ---
 
 你有没有注意过，大模型回答问题总是一个字一个字往外冒？像有人在屏幕后面打字，而不是把整段话一次性推给你。

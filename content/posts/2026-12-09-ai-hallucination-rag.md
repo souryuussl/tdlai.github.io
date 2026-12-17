@@ -10,6 +10,7 @@ cover:
   image: "/images/ai-series/ai-series-04-cover.png"
   alt: "AI 幻觉与知识库自救：从闭卷考试到开卷考试"
 draft: false
+outcome: "一套给智能体配知识库的最小做法，少编造"
 ---
 
 先设想一个很常见的场景。

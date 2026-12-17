@@ -10,6 +10,7 @@ cover:
   image: "/images/ai-series/ai-series-05-cover.png"
   alt: "智能体开发时间分配：知识库 40%、提示词 40%、调试 20%"
 draft: false
+outcome: "一张智能体时间分配表：先分清该改提示词还是改知识库"
 ---
 
 第一次做智能体，最容易掉进的坑是：把提示词改了二十遍，还是不满意。

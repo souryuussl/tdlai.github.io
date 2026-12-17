@@ -171,6 +171,7 @@
     <p>{{ if $isEncrypted }}{{ i18n "protected_summary" }}{{ else }}{{ .Summary | plainify | htmlUnescape }}{{ if .Truncated }}...{{ end }}{{ end }}</p>
   </div>
   {{- end }}
+  {{- partial "entry-outcome.html" . }}
   {{- if not (.Param "hideMeta") }}
   <footer class="entry-footer">
     {{- partial "post_meta.html" (dict "page" . "is_list" true) -}}

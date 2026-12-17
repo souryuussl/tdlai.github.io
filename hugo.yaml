@@ -20,10 +20,10 @@ outputs:
 
 params:
   env: production
-  disableSpecial1stPost: true
+  disableSpecial1stPost: false
   DateFormat: "2006年1月2日"
   ShowLastMod: false
-  description: "AI 工具学习、实用攻略与 AI 教育实践。"
+  description: "高职教师的 AI 工作流——不讲 AI 多厉害，只陪高职教师把手头活干完。"
   author: "TDLAI"
   defaultImage: "/images/tdlai-brand.png"
   assets:
@@ -36,7 +36,7 @@ params:
   defaultTheme: auto
   disableThemeToggle: false
   ShowReadingTime: true
-  ShowWordCount: true
+  ShowWordCount: false
   ShowCodeCopyButtons: true
   ShowToc: true
   TocOpen: false
@@ -47,13 +47,13 @@ params:
   cardMode:
     enabled: true
     title: "TDLAI"
-    subtitle: "从 AI 工具实测和使用攻略出发，探索 AI 如何帮助学习与教学。持续记录实践、判断与教育场景中的真实问题。<br>合作/交流请在小红书、微信公众号、Bilibili 搜索：<strong>桃大龙的生活实验室</strong>；视频号搜索：<strong>TDLAI</strong>。"
+    subtitle: "高职教师的 AI 工作流<br>不讲 AI 多厉害，只陪高职教师把手头活干完。每周三更新，跟做产出一个小成果。"
     imageUrl: "images/tdlai-brand.png"
     imageTitle: "TDLAI 品牌形象：桃大龙与 TDL-AI 标识"
-    imageWidth: 180
-    imageHeight: 180
+    imageWidth: 150
+    imageHeight: 150
     buttons:
-      - name: "探索 AI 学习之旅"
+      - name: "最新一篇 ↓"
         url: "#home-posts"
   socialIcons:
     - name: "bilibili"
@@ -105,6 +105,10 @@ menu:
       name: "搜索"
       url: /search/
       weight: 40
+    - identifier: about
+      name: "关于"
+      url: /about/
+      weight: 50
 
 privacy:
   youtube:

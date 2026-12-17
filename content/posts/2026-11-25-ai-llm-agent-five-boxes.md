@@ -10,6 +10,7 @@ cover:
   image: "/images/ai-series/ai-series-01-cover.png"
   alt: "五个发展阶段示意：AI、机器学习、深度学习、大模型、智能体由内向外层层长出"
 draft: false
+outcome: "一张图分清大模型、智能体和知识库的关系"
 ---
 
 夜里十点，你还在改明天要用的练习。手机弹出一条提醒：明早教研会的记录还没交。
