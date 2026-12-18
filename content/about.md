@@ -16,7 +16,7 @@ ShowWordCount: false
 ## 也在这些地方更新
 
 - 微信公众号：桃大龙的生活实验室
-- 小红书：TDLAI
+- 小红书：[TDLAI](https://www.xiaohongshu.com/search_result?keyword=TDLAI)
 - B站：TDLAI
 - 视频号：TDLAI
 
