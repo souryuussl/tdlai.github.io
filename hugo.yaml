@@ -23,7 +23,7 @@ params:
   disableSpecial1stPost: false
   DateFormat: "2006年1月2日"
   ShowLastMod: false
-  description: "高职教师的 AI 工作流——不讲 AI 多厉害，只陪高职教师把手头活干完。"
+  description: "高职教师的 AI 工作流——不讲 AI 多厉害，只陪高职教师把手头活干完。也适合所有高校一线教师。"
   author: "TDLAI"
   defaultImage: "/images/tdlai-brand.png"
   assets:
@@ -47,7 +47,7 @@ params:
   cardMode:
     enabled: true
     title: "TDLAI"
-    subtitle: "高职教师的 AI 工作流<br>不讲 AI 多厉害，只陪高职教师把手头活干完。每周三更新，跟做产出一个小成果。"
+    subtitle: "高职教师的 AI 工作流<br>不讲 AI 多厉害，只陪高职教师把手头活干完。每周三更新，跟做产出一个小成果。<br><span style=\"font-size:0.85em;opacity:0.75\">也适合所有高校一线教师</span>"
     imageUrl: "images/tdlai-brand.png"
     imageTitle: "TDLAI 品牌形象：桃大龙与 TDL-AI 标识"
     imageWidth: 150
