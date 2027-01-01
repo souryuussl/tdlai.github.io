@@ -1,6 +1,6 @@
 ---
 title: "大一学生为什么先别用 AI 写代码？一条教学红线的来由"
-date: 2026-12-30
+date: 2027-01-01
 description: "AI 能生成大部分代码，为什么有的老师反而要求大一学生先手写？这不是拒绝工具，而是关于学习顺序的判断。本文讨论这条红线背后的理由、适用边界，以及人工复核、敏感数据、成本这三条通用规则。"
 categories: ["AI+教育"]
 tags: ["AI 教学", "AI 编程", "教学伦理", "学习路径", "AI 赋能教学"]
@@ -9,7 +9,7 @@ series_order: 7
 cover:
   image: "/images/ai-series/ai-series-07-cover.png"
   alt: "AI 编程的分阶段路径：先手写打底，再辅助提效，最后独立交付"
-draft: true
+draft: false
 ---
 
 如果 AI 已经能写出能跑的代码，为什么还要让学生手写？
